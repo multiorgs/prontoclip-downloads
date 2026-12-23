@@ -7,7 +7,7 @@ Installers and speech models for [Prontoclip](https://prontoclip.com), the deskt
 
 ## Speech models (release `voz-1`)
 
-Prontoclip downloads these files the first time it opens and checks each one against a SHA-256 list that ships inside the app. They are 8-bit quantized copies of [Systran/faster-whisper-small](https://huggingface.co/Systran/faster-whisper-small) and [Systran/faster-whisper-medium](https://huggingface.co/Systran/faster-whisper-medium), which are CTranslate2 conversions of [OpenAI Whisper](https://github.com/openai/whisper). Both are distributed under the MIT License:
+Prontoclip downloads these files only when it has to transcribe speech on the computer itself (for example, when the online transcription can’t be reached), and checks each one against a SHA-256 list that ships inside the app. They are 8-bit quantized copies of [Systran/faster-whisper-small](https://huggingface.co/Systran/faster-whisper-small) and [Systran/faster-whisper-medium](https://huggingface.co/Systran/faster-whisper-medium), which are CTranslate2 conversions of [OpenAI Whisper](https://github.com/openai/whisper). Both are distributed under the MIT License:
 
 > Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
 >
